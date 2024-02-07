@@ -1,1 +1,4 @@
-Welcome to the hexapod wiki!
+Welcome to the Phoenix Hexapod wiki!
+
+## Development Notes
+
